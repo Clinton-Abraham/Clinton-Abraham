@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./clinton.png" alt="Clinton Abraham - Coding"
+<img src="./clintonx.png" alt="Clinton Abraham - Coding"
 width="100%"
 height="180">
 
