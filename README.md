@@ -1,8 +1,11 @@
-<p align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8c00,100:000000&height=200&section=header&text=Clinton%20Abraham&fontColor=FFFFFF&fontSize=40&animation=fadeIn&fontAlignY=35" width="100%"/>
+<img src="./clinton.png" alt="Clinton Abraham - Coding"
+width="100%"
+height="180">
 
-</p>
+</div>
+
 
 ### 👨‍💼 Professional Details
 
