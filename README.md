@@ -14,7 +14,8 @@ height="180">
 - **Founder & Developer :** [SPACE X BOTS](https://telegram.me/space_x_bots)
 - **Former PPC Engineer :** Ford - Chennai, India
 - **Former Store Manager :** Airtel - Kanyakumari, India
-- **Former Technical Advisor :** Harley Davidson - Chennai, India  
+- **Former Technical Advisor :** Harley Davidson - Chennai, India
+- **Former PPC & QC Engineer :** Nixon Engineering - Chennai, India
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
