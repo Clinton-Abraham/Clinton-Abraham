@@ -20,9 +20,10 @@ height="180">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ### 🎓 Education  
-- Alltechz Solutions, Chennai ( A+, N+, CCNA & CCNP )  
-- Mar Ephraem College of Engineering & Technology ( B.E. in Mechanical engineering )  
-- Sun College of Engineering and Technology, Nagercoil ( Diploma in Mechanical engineering )  
+
+- Alltechz Solutions, Chennai — A+, N+, CCNA & CCNP
+- Mar Ephraem College of Engineering & Technology — B.E. in Mechanical Engineering
+- Sun College of Engineering and Technology, Nagercoil — Diploma in Mechanical Engineering
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
